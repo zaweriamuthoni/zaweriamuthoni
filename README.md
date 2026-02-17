@@ -1,8 +1,8 @@
 # Hi there 👋 I'm Zaweria Muthoni
 
 💻 Computer Programming Student  
-🌱 Currently learning Python, React, JavaScript 
-🎯 Focusing on software engineering 
+🌱 Currently learning Python, React, JavaScript  
+🎯 Focusing on software engineering  
 📍 Kenya  
 
 ---
