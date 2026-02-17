@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there 👋 I'm Zaweria Muthoni
 
-<!--
-**zaweriamuthoni/zaweriamuthoni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Programming Student  
+🌱 Currently learning Python, React, JavaScript 
+🎯 Focusing on software engineering 
+📍 Kenya  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- HTML
+- CSS
+- Java
+- MySQL
+- Git & GitHub
+
+---
+
+## 📌 Currently Working On
+- Improving my frontend skills
+- Building small practice projects
+- Strengthening programming concepts
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/zaweriamuthoni
+- Email: zaweriakariuki93@gmail.com
+
+---
+
+✨ “Consistent practice builds powerful skills.”
